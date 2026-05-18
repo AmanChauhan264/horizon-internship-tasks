@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> - User Auth System</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    <div class="auth-header">
+      <h1>Secure Dashboard</h1>
+      <p>Your protected workspace</p>
+    </div>
+
+    <div class="dashboard-content">
+      <p class="welcome-text">
+        Welcome back, 
+        <span class="user-name-highlight"><%= user ? user.name : 'User' %>!</span>
+      </p>
+      <p style="margin-top: 1.5rem; color: var(--text-secondary); font-size: 0.95rem;">
+        You have successfully logged in. This page is protected and only visible to authenticated users. Your session is securely managed.
+      </p>
+    </div>
+
+    <a href="/logout" class="btn btn-danger">Log Out</a>
+  </div>
+
+</body>
+</html>
